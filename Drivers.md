@@ -7,9 +7,11 @@ _Source: All of these links where extracted from the "Raven Desktop" electron ap
 ### Avision Pro
 Windows
 Wireless
+https://storage.googleapis.com/raven-185914.appspot.com/desktop-raven/build/windows/resources/drivers/Avision_Twain/Avision.zip";
 
 Mac
-
+Wireless
+https://storage.googleapis.com/desktop.storage.raven.com/Drivers/production/mac/Raven-A-Driver-latest.pkg
 
 ### Avision Pro wireless MacOS driver
 https://storage.googleapis.com/desktop.storage.raven.com/Drivers/production/mac/Raven-A-Driver-latest.pkg
