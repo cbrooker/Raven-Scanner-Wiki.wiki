@@ -34,13 +34,13 @@ https://storage.googleapis.com/desktop.storage.raven.com/Drivers/production/mac/
 ### Avision Original2 wireless Windows driver
 https://storage.googleapis.com/desktop.storage.raven.com/Drivers/production/windows/Original2.zip
 
-###Avision Original2 USB MacOS driver
+### Avision Original2 USB MacOS driver
 https://storage.googleapis.com/desktop.storage.raven.com/Drivers/production/mac/Raven-A-Driver-latest.pkg
 
-###Avision Original2 USB Windows driver
+### Avision Original2 USB Windows driver
 https://storage.googleapis.com/desktop.storage.raven.com/Drivers/production/windows/Original2.zip
 
-###Raven Compact Wireless Mac driver
+### Raven Compact Wireless Mac driver
 https://storage.googleapis.com/desktop.storage.raven.com/Drivers/production/mac/Raven-A-Driver-latest.pkg
 
 ###Raven Compact Wireless Windows driver
@@ -79,5 +79,5 @@ https://storage.googleapis.com/raven-185914.appspot.com/desktop-raven/build/wind
 ###Avision GO USB MacOS driver
 https://storage.googleapis.com/desktop.storage.raven.com/Drivers/production/mac/Raven-A-Driver-latest.pkg
 
-###Avision GO USB Windows driver
+### Avision GO USB Windows driver
 https://storage.googleapis.com/desktop.storage.raven.com/Drivers/production/windows/Go.zip
